@@ -1,5 +1,5 @@
 ### Moin, I'm Bene 👋
-Software developer from Meppen, Germany. I specialize in system integrations and interfaces, connecting shops, CRMs and ERP systems. I also build WordPress sites and custom plugins.
+Software developer from Haselünne, Germany. I specialize in system integrations and interfaces, connecting shops, CRMs and ERP systems. I also build WordPress sites and custom plugins.
 
 Developer at [steda](https://steda.de) and freelancing as [Schulte Digital Solutions](https://schultedigital.de).
 
